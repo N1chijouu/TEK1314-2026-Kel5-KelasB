@@ -16,7 +16,7 @@ Pengujian keamanan dilakukan pada replika backend IoT KABITA di VirtualBox. Targ
 |---|---|---|
 | Reconnaissance | ET SCAN pada Sguil | Dari 65.535 port TCP, 80 dan 2222 terbuka, 443 tertutup, 65.532 filtered. |
 | Exploitation / Akses | Log SSH; tidak ada alert Sguil baru terkait uji | Hydra berhenti karena autentikasi password tidak didukung. |
-| Availability | Custom rule Snort | Sebelum mitigasi 20 HTTP 200; sesudahnya 3 HTTP 200 dan 17 HTTP 429. Pemeriksaan HEAD normal kembali 200. |
+| Availability | Custom rule Snort | Sebelum mitigasi 20 HTTP 200; sesudahnya 3 HTTP 200 dan 17 HTTP 429. Pemeriksaan HEAD normal mendapat HTTP 200. |
 
 ## Video Demo — Purple Team Loop (Availability)
 
@@ -32,3 +32,8 @@ Demonstrasi pada replika backend IoT KABITA mencakup pengujian HTTP sebelum miti
 - [Logbook](LOGBOOK.md), [Indeks bukti](docs/evidence/README.md)
 - [Status laporan dan video](docs/final/README.md), [Status presentasi](docs/presentation-final/README.md)
 
+## Status artefak akhir
+- 23 screenshot pengujian akhir tersedia pada [indeks bukti](docs/evidence/README.md).
+- Incident Report telah disusun; PDF belum diunggah.
+- Presentasi akhir 12 slide telah disusun di Canva; PDF belum diunggah.
+- Video demo tersedia melalui tautan Google Drive di atas.
