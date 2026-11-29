@@ -34,6 +34,6 @@ Demonstrasi pada replika backend IoT KABITA mencakup pengujian HTTP sebelum miti
 
 ## Status artefak akhir
 - 23 screenshot pengujian akhir tersedia pada [indeks bukti](docs/evidence/README.md).
-- Incident Report telah disusun; PDF belum diunggah.
+- [Incident Report (PDF)](docs/final/incident_report.pdf) — tersedia.
 - Presentasi akhir 12 slide telah disusun di Canva; PDF belum diunggah.
 - Video demo tersedia melalui tautan Google Drive di atas.
