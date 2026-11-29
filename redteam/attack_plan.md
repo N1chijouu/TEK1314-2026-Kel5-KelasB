@@ -1,3 +1,5 @@
+> Arsip rencana awal Fase 2. Dokumen pengujian aktual: [Attack Plan](../docs/redteam/attack_plan.md).
+
 # Attack Plan Fase 2 (Red Team)
 **Kelompok 5 - TEK1314 Keamanan Siber**
 **Target Node Replika:** 10.5.12.10 (Ubuntu Server - Backend KABITA)

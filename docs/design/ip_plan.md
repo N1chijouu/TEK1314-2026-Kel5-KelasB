@@ -1,7 +1,6 @@
 # IP Plan — Kelompok 5 B
 
----
-
+## Fase 1
 **Skenario:** Simulasi serangan & monitoring pada segmen jaringan terisolasi kelompok, menggunakan Kali Linux sebagai attacker dan Metasploitable 2 sebagai target, dipantau oleh Security Onion.
 
 **Subnet kelompok:** `192.168.5.0/24`
@@ -13,21 +12,17 @@
 | **Monitoring** | `192.168.5.200` | Security Onion | IDS & Traffic Monitoring |
 
 ---
-## Pembaruan Desain Jaringan (Minggu ke-9)
 
-Sesuai dengan *Case Study* PBL, arsitektur dimigrasi dari *Flat Network* (Metasploitable 2) menjadi **Segmentasi Jaringan** berbasis Ubuntu Server agar mereplikasi *tech stack* IoT secara akurat.
+## Fase 2–3
+| Perangkat | Hostname | Interface | IP | Jalur lab |
+|---|---|---|---|---|
+| Kali Linux | kali | eth1 | 10.5.11.10/24 | 10.5.12.0/24 via 10.5.11.1 |
+| Linux Router | router-lab | enp0s8 | 10.5.11.1/24 | Segmen Kali |
+| Linux Router | router-lab | enp0s9 | 10.5.12.1/24 | Segmen server |
+| Ubuntu Server | serverproject | enp0s8 | 10.5.12.10/24 | 10.5.11.0/24 via 10.5.12.1 |
+| Security Onion | SecOnion | eth0 | Tanpa IP | Capture pasif |
+| Security Onion | SecOnion | eth1 | 192.168.0.1/24 | Management |
 
-**Alasan Perubahan:**
-1.  **Target Node:** Menggunakan Ubuntu Server (Nginx, PHP, MySQL) yang jauh lebih representatif untuk simulasi *backend* IoT dibandingkan Metasploitable.
-2.  **Network Segmentation:** Pemisahan subnet Attacker dan Target menggunakan Router Linux sebagai *Choke Point* (Firewall terpusat) guna menerapkan prinsip *Defense in Depth*.
+IP forwarding router aktif. Kali, router dan server memiliki adapter NAT untuk akses administrasi atau internet; jalur pengujian menggunakan subnet lab. Server menjalankan HTTP 80 dan SSH 2222. MySQL hanya listen pada localhost. UFW mengizinkan 443 untuk HTTPS, tetapi belum ada layanan yang listen pada port tersebut.
 
-**Skema IP Tersegmentasi (Kelompok 5):**
-| Node / Peran | IP Address | Gateway | Layanan Utama |
-| :--- | :--- | :--- | :--- |
-| Router (Attacker) | 10.5.11.1/24 | - | Gateway Segmen A |
-| Attacker (Kali) | 10.5.11.10/24 | 10.5.11.1 | Penetration Testing |
-| Router (Target) | 10.5.12.1/24 | - | Gateway Segmen B |
-| Target (Ubuntu) | 10.5.12.10/24 | 10.5.12.1 | Nginx (80), SSH (2222), MySQL |
-| SOC (Onion Mgmt) | 10.5.12.30/24 | 10.5.12.1 | Sguil / Hunt Dashboard |
-
-*Desain Minggu ke-4 di atas tetap dipertahankan sesuai instruksi PBL.*
+[Topologi final](topology_final.md) | [Indeks bukti](../evidence/README.md)

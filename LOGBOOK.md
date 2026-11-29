@@ -45,3 +45,21 @@
 * **Status:** Selesai.
 
 ---
+
+### Minggu 9 — Replika backend KABITA
+- Penyesuaian topologi, IP plan, dan tech stack backend.
+- Hardening akses SSH, firewall, database dan aplikasi.
+- Artefak: [deklarasi tech stack](docs/presentation-minggu9/tech_stack_declaration.md), [bukti hardening](blueteam/evidence/).
+
+### 28–29 November 2026 — Pengujian Availability
+- Menyiapkan dashboard monitoring dan custom rule Snort.
+- Pada rekaman demo, 20 request sebelum mitigasi mendapat HTTP 200.
+- Menerapkan Nginx Rate Limiting, kemudian mengulang pengujian dengan 20 request. Hasil: 3 HTTP 200 dan 17 HTTP 429.
+- Pemeriksaan akses normal setelah pengujian mendapat HTTP 200.
+
+### 29 November 2026 — Pengujian Reconnaissance dan SSH
+- Memeriksa IP, routing, firewall dan status layanan.
+- Nmap menguji port TCP, versi layanan dan perkiraan OS. Pemindaian lengkap menunjukkan dua port terbuka.
+- Security Onion mencatat alert ET SCAN dan User-Agent Nmap.
+- Pengujian autentikasi SSH serta Hydra menunjukkan metode password tidak tersedia. Log server mencatat koneksi sebelum autentikasi.
+- Hasil: [Purple Team Log](docs/purple-team-log.md).
