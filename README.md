@@ -18,6 +18,12 @@ Pengujian keamanan dilakukan pada replika backend IoT KABITA di VirtualBox. Targ
 | Exploitation / Akses | Log SSH; tidak ada alert Sguil baru terkait uji | Hydra berhenti karena autentikasi password tidak didukung. |
 | Availability | Custom rule Snort | Sebelum mitigasi 20 HTTP 200; sesudahnya 3 HTTP 200 dan 17 HTTP 429. Pemeriksaan HEAD normal kembali 200. |
 
+## Video Demo — Purple Team Loop (Availability)
+
+[Video demo HTTP Request Flood (Google Drive)](https://drive.google.com/file/d/11J4c3ejw2ew_enSK5RzubG9YT6fqBxPx/view?usp=sharing)
+
+Demonstrasi pada replika backend IoT KABITA mencakup pengujian HTTP sebelum mitigasi, deteksi melalui Security Onion/Snort, penerapan Nginx Rate Limiting, pengujian ulang, dan verifikasi akses normal. Hasil pengujian ulang: 3 HTTP 200 dan 17 HTTP 429 dari 20 request.
+
 ## Dokumentasi
 - Fase 1: [Baseline](docs/phase-1-baseline/baseline-report.md)
 - Fase 2: [Vulnerability assessment](docs/phase-2-va/README.md), [deklarasi tech stack](docs/presentation-minggu9/tech_stack_declaration.md), [Attack Plan](docs/redteam/attack_plan.md), [Hardening Checklist](docs/blueteam/hardening_checklist.md)
