@@ -1,3 +1,3 @@
 # Fase 3 — Incident Response
 
-Lihat [Purple Team Log](../purple-team-log.md), [daftar bukti](../evidence/README.md) dan [status artefak final](../final/README.md). Laporan final menunggu kelengkapan bukti.
+[Purple Team Log](../purple-team-log.md) | [Bukti](../evidence/README.md) | [Laporan dan video](../final/README.md) | [Presentasi](../presentation-final/README.md)

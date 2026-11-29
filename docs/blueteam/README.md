@@ -1,3 +1,6 @@
-# Dokumentasi Blue Team
+# Blue Team
 
-Dokumentasi historis tetap di [blueteam](../../blueteam/). Lihat [hardening checklist](../../blueteam/hardening_checklist.md) dan [bukti lama](../../blueteam/evidence/). Folder ini menjadi indeks sesuai struktur panduan final; tidak memindahkan atau menghapus file lama.
+- [Hardening Checklist akhir](hardening_checklist.md)
+- [Bukti hardening Fase 2](../../blueteam/evidence/)
+- [Purple Team Log](../purple-team-log.md)
+- [Indeks bukti](../evidence/README.md)

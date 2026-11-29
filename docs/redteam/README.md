@@ -1,3 +1,5 @@
-# Dokumentasi Red Team
+# Red Team
 
-Lihat [Attack Plan](../../redteam/attack_plan.md) dan [Purple Team Log](../purple-team-log.md). Dokumen historis tetap pada lokasi awal.
+- [Attack Plan dan hasil pengujian](attack_plan.md)
+- [Purple Team Log](../purple-team-log.md)
+- [Indeks bukti](../evidence/README.md)

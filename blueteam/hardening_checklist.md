@@ -1,3 +1,5 @@
+> Arsip checklist Fase 2. Hasil pemeriksaan akhir: [Hardening Checklist](../docs/blueteam/hardening_checklist.md).
+
 # Hardening Checklist (Standar Minimum Fase 2)
 **Kelompok 5 - TEK1314 Keamanan Siber**
 **Target Node:** 10.5.12.10 (Ubuntu Server - Replika Backend KABITA)
@@ -16,16 +18,3 @@
 | **10** | **C. Data & Application** | Mencegah SQL Injection menggunakan Prepared Statements pada form pencarian web | Selesai | `web_sqli_failed.png` (Payload SQLi tidak tereksekusi) |
 | **11** | **C. Data & Application** | Mengaktifkan Logging aktivitas mencurigakan (Security Onion/Snort memantau traffic ke Target Node) | Selesai | `squil_detect_nmap.png` (Alert ET SCAN muncul) |
 | **12** | **C. Data & Application** | Mengunci akses Database (Bind Address ke 127.0.0.1) agar tidak terekspos ke jaringan luar | Selesai | `port_audit_db.png` (MySQL hanya listen di localhost) |
-
-
-## Audit akhir (persiapan)
-Status pada tabel di atas adalah catatan historis. Isi 11 screenshot lama belum diaudit ulang secara visual. Pada pemeriksaan lab terakhir, SSH port 2222, autentikasi key-only, root login nonaktif, UFW default deny incoming, MySQL bind localhost dan layanan IDS telah dilaporkan/diamati. Bukti terbaru perlu diarsipkan.
-
-| Kontrol tambahan | Status |
-|---|---|
-| Custom rule Snort HTTP | Alert teramati; bukti final menunggu arsip |
-| Nginx Rate Limiting | HTTP 429 dan log penolakan teramati; status akhir setelah perekaman perlu diperiksa |
-| Fail2Ban | Tidak diterapkan |
-| MFA dashboard / pengelolaan secret | Belum terverifikasi; tidak diklaim selesai |
-
-Rate Limiting merupakan kontrol tambahan layanan aplikasi, bukan pengganti kontrol minimum A/B/C.
