@@ -45,3 +45,16 @@
 * **Status:** Selesai.
 
 ---
+
+### Minggu 9 — Pembaruan desain
+Migrasi ke Ubuntu Server dan dua subnet lab, sesuai [deklarasi tech stack](docs/presentation-minggu9/tech_stack_declaration.md) dan [IP Plan](docs/design/ip_plan.md). Status bukti historis perlu dicocokkan.
+
+### 28 November 2026 — Persiapan demonstrasi final
+- Pemeriksaan routing, layanan Nginx/PHP/MySQL dan SSH.
+- Dashboard monitoring server dan pencatatan durasi HTTP.
+- Verifikasi packet capture Security Onion, custom rule Snort, dan alert Sguil.
+- Uji terbatas HTTP: pada salah satu uji setelah mitigasi, 3 HTTP 200 dan 17 HTTP 429 dari 20 permintaan. Akses normal HTTP 200 juga teramati pada pemeriksaan terpisah.
+- Konfigurasi mitigasi dicadangkan. Bukti perbandingan rekaman akhir menunggu audit.
+
+### Persiapan final
+Kelompok melaporkan 12 potongan video telah direkam. Durasi dan isi final belum diperiksa. Lihat [daftar bukti](docs/evidence/README.md).

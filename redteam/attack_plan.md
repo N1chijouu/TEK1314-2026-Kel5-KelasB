@@ -22,11 +22,15 @@ Rencana serangan ini disusun berdasarkan kerentanan potensial pada replika siste
 - **Ekspektasi:** Serangan akan gagal total. Server telah dikonfigurasi dengan `PasswordAuthentication no` dan mewajibkan SSH Key-based Authentication. Server akan merespons dengan `Permission denied (publickey)`.
 - **Relevansi:** Menguji efektivitas mitigasi akses (Kategori A) yang telah diterapkan pada Fase 1.
 
-## Skenario 3: Availability (SYN Flood DoS)
-- **Kategori:** Availability (Maksimal 1 dari 3 skenario)
-- **Teknik:** SYN Flood / Denial of Service sederhana pada 1 layanan.
-- **Tools:** hping3 (skala lab, terkontrol).
-- **Target:** Port 80 (Web Server Nginx) di 10.5.12.10.
-- **Tujuan:** Membanjiri layanan web dengan paket SYN untuk menguji ketahanan server dan menghabiskan resource koneksi (TCP backlog).
-- **Ekspektasi:** Layanan web akan melambat atau tidak dapat diakses sementara. Aktivitas ini akan memicu alert traffic anomali (S0) di log Zeek/Snort Security Onion.
-- **Relevansi:** Menguji aspek ketersediaan (Availability) dari sistem Backend IoT KABITA jika mendapat serangan DoS.
+## Skenario 3: Availability (Simulasi HTTP Request Berlebihan)
+- Kategori: Availability (satu dari tiga skenario).
+- Teknik aktual: pengujian HTTP terbatas pada lapisan aplikasi (simulasi HTTP Flood).
+- Tools: cURL.
+- Target: layanan HTTP Nginx pada 10.5.12.10, port 80.
+- Tujuan: mengevaluasi deteksi trafik berlebihan dan efektivitas pembatasan request.
+- Ekspektasi: alert Snort, HTTP 429 setelah mitigasi, akses normal tetap tersedia.
+- Hasil awal: pembatasan dan deteksi teramati; gangguan layanan DoS tidak terbukti.
+- Perubahan: rencana awal menggunakan SYN Flood pada lapisan transport; implementasi beralih ke HTTP karena relevan dengan backend web. Kategori tetap Availability. Persetujuan formal perubahan teknik belum terdokumentasi.
+- Bukti dan status: [Purple Team Log](../docs/purple-team-log.md).
+
+Catatan: ekspektasi skenario 1 dan 2 di atas tidak dianggap hasil aktual tanpa bukti.

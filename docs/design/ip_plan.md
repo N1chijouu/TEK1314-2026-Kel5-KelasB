@@ -31,3 +31,15 @@ Sesuai dengan *Case Study* PBL, arsitektur dimigrasi dari *Flat Network* (Metasp
 | SOC (Onion Mgmt) | 10.5.12.30/24 | 10.5.12.1 | Sguil / Hunt Dashboard |
 
 *Desain Minggu ke-4 di atas tetap dipertahankan sesuai instruksi PBL.*
+
+## Catatan implementasi aktual — 28 November 2026
+| Node | Hostname / interface | IP aktual |
+|---|---|---|
+| Kali | kali / eth1 | 10.5.11.10/24 |
+| Router | router-lab / enp0s8 | 10.5.11.1/24 |
+| Router | router-lab / enp0s9 | 10.5.12.1/24 |
+| Ubuntu | serverproject / enp0s8 | 10.5.12.10/24 |
+| Security Onion | SecOnion / eth0 | Capture pasif, tanpa IP |
+| Security Onion | SecOnion / eth1 | 192.168.0.1/24 |
+
+Alamat SOC 10.5.12.30 dan hostname SRV-WEB-KEL05B merupakan dokumentasi rancangan/historis, bukan kondisi aktual yang terakhir diamati. Route lab dua arah melalui router telah diuji; persistensi setelah reboot belum terverifikasi. NAT administrasi terpisah dari jalur pengujian. Diagram final dan screenshot IP menunggu pengarsipan.
