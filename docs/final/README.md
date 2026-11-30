@@ -1,7 +1,7 @@
 # Artefak Final Fase 3
 
 - [Incident Report (PDF)](incident_report.pdf) — laporan akhir 15 halaman.
-- [Video Demo — Purple Team Loop kategori Availability (HTTP Request Flood)](https://drive.google.com/file/d/11J4c3ejw2ew_enSK5RzubG9YT6fqBxPx/view?usp=sharing) — Google Drive.
+- [Folder Video Demo — Purple Team Loop kategori Availability (HTTP Request Flood)](https://drive.google.com/drive/folders/1jxk-mO1I9pwIkJj2yfqacR0iLwuG8atj?usp=sharing) — Google Drive.
 
 Video mendemonstrasikan siklus pengujian, deteksi Security Onion/Snort, mitigasi Nginx Rate Limiting, pengujian ulang, dan verifikasi layanan HTTP pada replika backend IoT KABITA.
 

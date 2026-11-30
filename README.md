@@ -20,7 +20,7 @@ Pengujian keamanan dilakukan pada replika backend IoT KABITA di VirtualBox. Targ
 
 ## Video Demo — Purple Team Loop (Availability)
 
-[Video demo HTTP Request Flood (Google Drive)](https://drive.google.com/file/d/11J4c3ejw2ew_enSK5RzubG9YT6fqBxPx/view?usp=sharing)
+[Folder video demo HTTP Request Flood (Google Drive)](https://drive.google.com/drive/folders/1jxk-mO1I9pwIkJj2yfqacR0iLwuG8atj?usp=sharing)
 
 Demonstrasi pada replika backend IoT KABITA mencakup pengujian HTTP sebelum mitigasi, deteksi melalui Security Onion/Snort, penerapan Nginx Rate Limiting, pengujian ulang, dan verifikasi akses normal. Hasil pengujian ulang: 3 HTTP 200 dan 17 HTTP 429 dari 20 request.
 
@@ -36,4 +36,4 @@ Demonstrasi pada replika backend IoT KABITA mencakup pengujian HTTP sebelum miti
 - 23 screenshot pengujian akhir tersedia pada [indeks bukti](docs/evidence/README.md).
 - [Incident Report (PDF)](docs/final/incident_report.pdf) — tersedia.
 - Presentasi akhir 12 slide telah disusun di Canva; PDF belum diunggah.
-- Video demo tersedia melalui tautan Google Drive di atas.
+- Video demo tersedia melalui folder Google Drive di atas.
