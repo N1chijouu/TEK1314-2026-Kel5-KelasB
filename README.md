@@ -9,7 +9,7 @@ PBL Keamanan Siber — Kelompok 5, Kelas B
 - Muhammad Fauzia (J0404241151) — Blue Team
 
 ## Proyek
-Pengujian keamanan dilakukan pada replika backend IoT KABITA di VirtualBox. Target menggunakan Ubuntu Server, Nginx, PHP, dan MySQL. Kali Linux digunakan untuk pengujian, Linux Router menghubungkan dua subnet lab, dan Security Onion memantau trafik.
+KABITA merupakan sistem IoT untuk membaca identitas dan mengukur suhu tubuh. Pengujian keamanan dilakukan pada replika backend KABITA di VirtualBox, bukan pada perangkat IoT asli. Target menggunakan Ubuntu Server, Nginx, PHP, dan MySQL. Kali Linux digunakan untuk pengujian, Linux Router menghubungkan dua subnet lab, dan Security Onion memantau trafik.
 
 ## Hasil pengujian
 | Skenario | Deteksi | Hasil |
@@ -30,10 +30,10 @@ Demonstrasi pada replika backend IoT KABITA mencakup pengujian HTTP sebelum miti
 - Fase 3: [Incident response](docs/phase-3-incident/README.md), [Purple Team Log](docs/purple-team-log.md)
 - [IP Plan](docs/design/ip_plan.md), [Topologi final](docs/design/topology_final.md)
 - [Logbook](LOGBOOK.md), [Indeks bukti](docs/evidence/README.md)
-- [Status laporan dan video](docs/final/README.md), [Status presentasi](docs/presentation-final/README.md)
+- [Dokumentasi final](docs/final/README.md), [Presentasi final](docs/presentation-final/README.md)
 
-## Status artefak akhir
-- 23 screenshot pengujian akhir tersedia pada [indeks bukti](docs/evidence/README.md).
-- [Incident Report (PDF)](docs/final/incident_report.pdf) — tersedia.
-- Presentasi akhir 12 slide telah disusun di Canva; PDF belum diunggah.
-- Video demo tersedia melalui folder Google Drive di atas.
+## Dokumen final
+- [Incident Report (PDF)](docs/final/incident_report.pdf)
+- [Presentasi final (PDF)](docs/presentation-final/slides.pdf)
+- [Folder video demo (Google Drive)](https://drive.google.com/drive/folders/1jxk-mO1I9pwIkJj2yfqacR0iLwuG8atj?usp=sharing)
+- [Bukti pengujian akhir (23 screenshot)](docs/evidence/README.md)
